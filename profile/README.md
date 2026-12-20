@@ -24,7 +24,7 @@
 | Repository | Purpose |
 |---|---|
 | [`soqucoin/soqucoin`](https://github.com/soqucoin/soqucoin) | Soqucoin Core full node, consensus engine, and Qt wallet |
-| [`soqucoin/soqushield`](https://github.com/soqucoin/soqushield) | Post-quantum mobile and web wallet with ML-DSA-44 keys and Bech32m addresses |
+| [`soqucoin/soqushield-releases`](https://github.com/soqucoin/soqushield-releases) | Signed SoquShield APKs, each with its SHA-256 |
 | [`soqucoin/soqushield-sdk`](https://github.com/soqucoin/soqushield-sdk) | Flutter/Dart SDK for wallet integration and transaction signing |
 | [`soqucoin/soqtec`](https://github.com/soqucoin/soqtec) | Post-quantum custody and cross-chain settlement reference software |
 | [`soqucoin/soq-lightning-sdk`](https://github.com/soqucoin/soq-lightning-sdk) | Post-quantum eLTOO Lightning SDK (preview) |
